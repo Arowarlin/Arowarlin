@@ -10,6 +10,8 @@
 
 I build business software that support teams and small agencies can actually run: **tested Laravel APIs**, **typed React dashboards**, and **AI features with evaluation gates** instead of prompt-and-pray.
 
+I started with HTML, CSS and JavaScript, and I still build interfaces by hand before reaching for a framework.
+
 I came to development from three years of user support, so I care about the unglamorous parts: clear errors, audit trails, permissions, and documentation someone can follow at 2 a.m.
 
 ---
@@ -50,9 +52,11 @@ Paper-trading lab with multi-bot orchestration, risk guards and a web panel. My 
 
 ## Stack
 
+**Foundations** — HTML5, CSS3, JavaScript (ES6+), responsive design, accessibility, SQL
 **Backend** — PHP, Laravel 12, REST APIs, MySQL, Redis, Laravel Sanctum, PHPUnit / Pest
 **Frontend** — React 19, TypeScript, Vite, Tailwind CSS, Vitest, Playwright
 **AI / data** — Python, FastAPI, OpenAI and Anthropic APIs, RAG, evaluation harnesses
+**Also worked with** — Python (TradingLab, evals), Java (academic), Firebase, IndexedDB
 **Infrastructure** — Docker, GitHub Actions, Linux, Render / Fly.io
 **Practices** — RBAC, multi-tenancy, audit logs, OpenAPI, ADRs, accessibility
 
